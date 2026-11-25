@@ -920,7 +920,7 @@ Inspired by the sunset over Mount Roraima and the slow turn from day to night on
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=salda&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=salda&platform=sublime%20text)
 
 ## Description
 
@@ -1069,7 +1069,7 @@ Inspired by the white shores and turquoise shallows of Lake Salda, this theme pa
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=ocean&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=ocean&platform=sublime%20text)
 
 ## Description
 
@@ -1218,7 +1218,7 @@ Inspired by the deep sea and the quiet glow of life far below the surface, this 
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=reynisfjara&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=reynisfjara&platform=sublime%20text)
 
 ## Description
 
@@ -1367,7 +1367,7 @@ Inspired by the black sand of Reynisfjara at dusk, where basalt columns rise ove
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=etna&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=etna&platform=sublime%20text)
 
 ## Description
 
@@ -1516,7 +1516,7 @@ Inspired by Mount Etna's nighttime eruptions, this dark theme builds on an ashen
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=fuji&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=fuji&platform=sublime%20text)
 
 ## Description
 
@@ -1665,7 +1665,7 @@ Inspired by Mount Fuji at first light, this light theme rests on the soft coral-
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=spring&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=spring&platform=sublime%20text)
 
 ## Description
 
@@ -1814,7 +1814,7 @@ Inspired by a spring garden in full bloom, from tulip beds and crocus to the fir
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=bioluminescence&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=bioluminescence&platform=sublime%20text)
 
 ## Description
 
@@ -2833,7 +2833,7 @@ Inspired by Tokyo's neon-lit side streets, midnight skylines, and the quiet glow
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=sydney&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=sydney&platform=sublime%20text)
 
 ## Description
 
@@ -2982,7 +2982,7 @@ Inspired by Sydney Harbour at midday, from the white sails of the Opera House to
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=prague&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=prague&platform=sublime%20text)
 
 ## Description
 
@@ -3131,7 +3131,7 @@ Inspired by Prague after dark, from the deep blues of the Vltava to the gas lamp
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=vienna&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=vienna&platform=sublime%20text)
 
 ## Description
 
@@ -3280,7 +3280,7 @@ Inspired by a Viennese evening at the opera, from velvet seats and candlelit box
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=madrid&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=madrid&platform=sublime%20text)
 
 ## Description
 
@@ -3429,7 +3429,7 @@ Inspired by a Madrid balcony at midday, from sunlit facades and saffron awnings 
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=london&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=london&platform=sublime%20text)
 
 ## Description
 
@@ -3578,7 +3578,7 @@ Inspired by London at dusk, this dark theme rests on a slate grey base washed wi
    (Premium)
 </h1>
 
-[![Premium – buy on codigrate.com](https://img.shields.io/badge/Premium-Buy%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=dublin&platform=sublime%20text)
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=dublin&platform=sublime%20text)
 
 ## Description
 
